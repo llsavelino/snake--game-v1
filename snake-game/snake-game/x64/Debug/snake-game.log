@@ -1,0 +1,29 @@
+﻿  main.cpp
+C:\Users\lenilson.asantos1\source\repos\snake-game\utils.h(16,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2554' não pode ser representado na página de código atual (1252)
+  (compilando o arquivo fonte 'main.cpp')
+  
+C:\Users\lenilson.asantos1\source\repos\snake-game\utils.h(16,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2550' não pode ser representado na página de código atual (1252)
+  (compilando o arquivo fonte 'main.cpp')
+  
+C:\Users\lenilson.asantos1\source\repos\snake-game\utils.h(16,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2557' não pode ser representado na página de código atual (1252)
+  (compilando o arquivo fonte 'main.cpp')
+  
+C:\Users\lenilson.asantos1\source\repos\snake-game\utils.h(17,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2551' não pode ser representado na página de código atual (1252)
+  (compilando o arquivo fonte 'main.cpp')
+  
+C:\Users\lenilson.asantos1\source\repos\snake-game\utils.h(17,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\U0001F480' não pode ser representado na página de código atual (1252)
+  (compilando o arquivo fonte 'main.cpp')
+  
+C:\Users\lenilson.asantos1\source\repos\snake-game\utils.h(18,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u255A' não pode ser representado na página de código atual (1252)
+  (compilando o arquivo fonte 'main.cpp')
+  
+C:\Users\lenilson.asantos1\source\repos\snake-game\utils.h(18,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2550' não pode ser representado na página de código atual (1252)
+  (compilando o arquivo fonte 'main.cpp')
+  
+C:\Users\lenilson.asantos1\source\repos\snake-game\utils.h(18,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u255D' não pode ser representado na página de código atual (1252)
+  (compilando o arquivo fonte 'main.cpp')
+  
+C:\Users\lenilson.asantos1\source\repos\snake-game\main.cpp(50,31): warning C4244: 'argumento': conversão de 'time_t' para 'unsigned int', possível perda de dados
+  snake-game.vcxproj -> C:\Users\lenilson.asantos1\source\repos\snake-game\x64\Debug\snake-game.exe
+  'pwsh.exe' não é reconhecido como um comando interno
+  ou externo, um programa operável ou um arquivo em lotes.
